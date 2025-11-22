@@ -1,0 +1,8 @@
+id,dataSet,rFilter,name,generatedFilter,constructorJson,constructorR,errorMsg,revision
+1,1,"# Above you see the code that JASP generates for both value filtering and the drag&drop filter.
+# This default result is stored in 'generatedFilter' and can be replaced or combined with a custom filter.
+# To combine you can append clauses using '&': 'generatedFilter & customFilter & perhapsAnotherFilter'
+# Click the (i) icon in the lower right corner for further help.
+# 
+
+generatedFilter",,"generatedFilter <- rep(TRUE, rowcount)","{""formulas"":[]}",,,7

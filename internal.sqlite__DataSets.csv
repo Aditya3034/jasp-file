@@ -1,0 +1,13 @@
+id,dataFilePath,dataFileTimestamp,description,databaseJson,emptyValuesJson,revision,dataFileSynch
+1,C:/Users/DELL/Downloads/company details (1).csv,1763725529,Originally imported into JASP 0.19.3 on 2025-11-21 18:47:50,"null
+","{
+	""custom"" : true,
+	""strings"" : 
+	[
+		""."",
+		""NA"",
+		""NaN"",
+		""nan""
+	]
+}
+",12,1

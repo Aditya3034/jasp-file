@@ -1,0 +1,12 @@
+Files extracted from JASP container:
+manifest.json
+analyses.json
+index.html
+internal.sqlite
+resources/0/jaspResults.json
+resources/0/jaspResultsFinishedWriting.txt
+resources/0/state
+resources/0/_0_t-1500370088.png
+resources/0/_1_t-1500368509.png
+resources/0/_2_t-1500367858.png
+resources/0/_3_t-1500367538.png

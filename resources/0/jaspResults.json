@@ -1,0 +1,726 @@
+{
+	"citations" : 
+	[
+		"JASP Team (2025). JASP (Version 0.19.3) [Computer software]."
+	],
+	"data" : 
+	{
+		"pieCharts" : 
+		{
+			"citations" : [],
+			"data" : 
+			{
+				"v39" : 
+				{
+					"aspectRatio" : 0.0,
+					"citations" : [],
+					"editOptions" : 
+					{
+						"errorType" : "validationError",
+						"reasonNotEditable" : "This plot cannot be edited because it uses polar coordinates (e.g., pie chart)."
+					},
+					"environmentName" : "plot_1",
+					"error" : false,
+					"errorMessage" : "",
+					"escapeHtml" : true,
+					"filePathPng" : "resources/0/_1_t-1500368509.png",
+					"height" : 320,
+					"messages" : [],
+					"name" : "v39",
+					"nestedOptionMustBe" : {},
+					"nestedOptionMustContain" : {},
+					"optionMustBe" : 
+					{
+						"splitBy" : "",
+						"splitBy.types" : []
+					},
+					"optionMustContain" : 
+					{
+						"variables" : "JaspColumn_15_Encoded"
+					},
+					"position" : 9999,
+					"resizedByUser" : false,
+					"revision" : 0,
+					"status" : "complete",
+					"title" : "JaspColumn_15_Encoded",
+					"type" : "plot",
+					"width" : 480
+				},
+				"v50" : 
+				{
+					"aspectRatio" : 0.0,
+					"citations" : [],
+					"editOptions" : 
+					{
+						"errorType" : "validationError",
+						"reasonNotEditable" : "This plot cannot be edited because it uses polar coordinates (e.g., pie chart)."
+					},
+					"environmentName" : "plot_3",
+					"error" : false,
+					"errorMessage" : "",
+					"escapeHtml" : true,
+					"filePathPng" : "resources/0/_3_t-1500367538.png",
+					"height" : 320,
+					"messages" : [],
+					"name" : "v50",
+					"nestedOptionMustBe" : {},
+					"nestedOptionMustContain" : {},
+					"optionMustBe" : 
+					{
+						"splitBy" : "",
+						"splitBy.types" : []
+					},
+					"optionMustContain" : 
+					{
+						"variables" : "JaspColumn_64_Encoded"
+					},
+					"position" : 9999,
+					"resizedByUser" : false,
+					"revision" : 0,
+					"status" : "complete",
+					"title" : "JaspColumn_64_Encoded",
+					"type" : "plot",
+					"width" : 480
+				},
+				"v59" : 
+				{
+					"aspectRatio" : 0.0,
+					"citations" : [],
+					"editOptions" : 
+					{
+						"errorType" : "validationError",
+						"reasonNotEditable" : "This plot cannot be edited because it uses polar coordinates (e.g., pie chart)."
+					},
+					"environmentName" : "plot_0",
+					"error" : false,
+					"errorMessage" : "",
+					"escapeHtml" : true,
+					"filePathPng" : "resources/0/_0_t-1500370088.png",
+					"height" : 320,
+					"messages" : [],
+					"name" : "v59",
+					"nestedOptionMustBe" : {},
+					"nestedOptionMustContain" : {},
+					"optionMustBe" : 
+					{
+						"splitBy" : "",
+						"splitBy.types" : []
+					},
+					"optionMustContain" : 
+					{
+						"variables" : "JaspColumn_17_Encoded"
+					},
+					"position" : 9999,
+					"resizedByUser" : false,
+					"revision" : 0,
+					"status" : "complete",
+					"title" : "JaspColumn_17_Encoded",
+					"type" : "plot",
+					"width" : 480
+				},
+				"v9" : 
+				{
+					"aspectRatio" : 0.0,
+					"citations" : [],
+					"editOptions" : 
+					{
+						"errorType" : "validationError",
+						"reasonNotEditable" : "This plot cannot be edited because it uses polar coordinates (e.g., pie chart)."
+					},
+					"environmentName" : "plot_2",
+					"error" : false,
+					"errorMessage" : "",
+					"escapeHtml" : true,
+					"filePathPng" : "resources/0/_2_t-1500367858.png",
+					"height" : 320,
+					"messages" : [],
+					"name" : "v9",
+					"nestedOptionMustBe" : {},
+					"nestedOptionMustContain" : {},
+					"optionMustBe" : 
+					{
+						"splitBy" : "",
+						"splitBy.types" : []
+					},
+					"optionMustContain" : 
+					{
+						"variables" : "JaspColumn_26_Encoded"
+					},
+					"position" : 9999,
+					"resizedByUser" : false,
+					"revision" : 0,
+					"status" : "complete",
+					"title" : "JaspColumn_26_Encoded",
+					"type" : "plot",
+					"width" : 480
+				}
+			},
+			"data_order" : 
+			{
+				"v39" : 1,
+				"v50" : 3,
+				"v59" : 0,
+				"v9" : 2
+			},
+			"error" : false,
+			"errorMessage" : "",
+			"escapeHtml" : true,
+			"initCollapsed" : false,
+			"messages" : [],
+			"name" : "pieCharts",
+			"nestedOptionMustBe" : {},
+			"nestedOptionMustContain" : {},
+			"optionMustBe" : 
+			{
+				"colorPalette" : "colorblind",
+				"pieChart" : true,
+				"splitBy" : "",
+				"splitBy.types" : []
+			},
+			"optionMustContain" : {},
+			"order_increment" : 4,
+			"position" : 9,
+			"title" : "Pie charts",
+			"type" : "container"
+		},
+		"stats" : 
+		{
+			"citations" : [],
+			"colCombines" : 
+			{
+				"citations" : [],
+				"error" : false,
+				"errorMessage" : "",
+				"escapeHtml" : true,
+				"fields" : {},
+				"listType" : "bool",
+				"messages" : [],
+				"name" : "",
+				"nestedOptionMustBe" : {},
+				"nestedOptionMustContain" : {},
+				"optionMustBe" : {},
+				"optionMustContain" : {},
+				"position" : 9999,
+				"rows" : [],
+				"title" : "",
+				"type" : "list"
+			},
+			"colFormats" : 
+			{
+				"citations" : [],
+				"error" : false,
+				"errorMessage" : "",
+				"escapeHtml" : true,
+				"fields" : 
+				{
+					"Maximum" : "sf:4;dp:3",
+					"Mean" : "sf:4;dp:3",
+					"Minimum" : "sf:4;dp:3",
+					"Std. Deviation" : "sf:4;dp:3"
+				},
+				"listType" : "string",
+				"messages" : [],
+				"name" : "",
+				"nestedOptionMustBe" : {},
+				"nestedOptionMustContain" : {},
+				"optionMustBe" : {},
+				"optionMustContain" : {},
+				"position" : 9999,
+				"rows" : [],
+				"title" : "colFormats",
+				"type" : "list"
+			},
+			"colNames" : 
+			{
+				"citations" : [],
+				"error" : false,
+				"errorMessage" : "",
+				"escapeHtml" : true,
+				"fields" : {},
+				"listType" : "string",
+				"messages" : [],
+				"name" : "",
+				"nestedOptionMustBe" : {},
+				"nestedOptionMustContain" : {},
+				"optionMustBe" : {},
+				"optionMustContain" : {},
+				"position" : 9999,
+				"rows" : 
+				[
+					"Variable",
+					"Valid",
+					"Missing",
+					"Mean",
+					"Std. Deviation",
+					"Minimum",
+					"Maximum"
+				],
+				"title" : "colNames",
+				"type" : "list"
+			},
+			"colOvertitles" : 
+			{
+				"citations" : [],
+				"error" : false,
+				"errorMessage" : "",
+				"escapeHtml" : true,
+				"fields" : {},
+				"listType" : "string",
+				"messages" : [],
+				"name" : "",
+				"nestedOptionMustBe" : {},
+				"nestedOptionMustContain" : {},
+				"optionMustBe" : {},
+				"optionMustContain" : {},
+				"position" : 9999,
+				"rows" : [],
+				"title" : "colOvertitles",
+				"type" : "list"
+			},
+			"colRowCombinations" : [],
+			"colTitles" : 
+			{
+				"citations" : [],
+				"error" : false,
+				"errorMessage" : "",
+				"escapeHtml" : true,
+				"fields" : 
+				{
+					"Maximum" : "Maximum",
+					"Mean" : "Mean",
+					"Minimum" : "Minimum",
+					"Missing" : "Missing",
+					"Std. Deviation" : "Std. Deviation",
+					"Valid" : "Valid",
+					"Variable" : ""
+				},
+				"listType" : "string",
+				"messages" : [],
+				"name" : "",
+				"nestedOptionMustBe" : {},
+				"nestedOptionMustContain" : {},
+				"optionMustBe" : {},
+				"optionMustContain" : {},
+				"position" : 9999,
+				"rows" : [],
+				"title" : "colTitles",
+				"type" : "list"
+			},
+			"colTypes" : 
+			{
+				"citations" : [],
+				"error" : false,
+				"errorMessage" : "",
+				"escapeHtml" : true,
+				"fields" : 
+				{
+					"Maximum" : "number",
+					"Mean" : "number",
+					"Minimum" : "number",
+					"Missing" : "integer",
+					"Std. Deviation" : "number",
+					"Valid" : "integer",
+					"Variable" : "string"
+				},
+				"listType" : "string",
+				"messages" : [],
+				"name" : "",
+				"nestedOptionMustBe" : {},
+				"nestedOptionMustContain" : {},
+				"optionMustBe" : {},
+				"optionMustContain" : {},
+				"position" : 9999,
+				"rows" : [],
+				"title" : "colTypes",
+				"type" : "list"
+			},
+			"data" : 
+			[
+				[
+					"JaspColumn_17_Encoded",
+					"JaspColumn_15_Encoded",
+					"JaspColumn_26_Encoded",
+					"JaspColumn_64_Encoded",
+					"JaspColumn_82_Encoded",
+					"JaspColumn_76_Encoded",
+					"JaspColumn_83_Encoded",
+					"JaspColumn_98_Encoded",
+					"JaspColumn_102_Encoded"
+				],
+				[
+					37129,
+					37129,
+					37129,
+					37129,
+					37129,
+					37129,
+					37129,
+					37129,
+					37129
+				],
+				[
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0,
+					0
+				],
+				[
+					3.0747663551401869,
+					3.3489725012793232,
+					3.1254006302351263,
+					3.077459667645237,
+					8.6268954186754296,
+					155.27765358614559,
+					6265.2844407336588,
+					24.123165180855935,
+					3.2056882760106657
+				],
+				[
+					1.1136705206690503,
+					1.0302126783327814,
+					1.2710851981488342,
+					1.1089539058232227,
+					21.418032734552217,
+					250.42624182161842,
+					6626.91965622928,
+					45.870428397839419,
+					3.023128536347266
+				],
+				[
+					1.0,
+					1.0,
+					1.0,
+					1.0,
+					0.0,
+					1.0,
+					0.0,
+					0.0,
+					0.0
+				],
+				[
+					5.0,
+					5.0,
+					5.0,
+					5.0,
+					440.0,
+					3891.0,
+					45279.0,
+					350.0,
+					25.0
+				]
+			],
+			"error" : false,
+			"errorMessage" : "",
+			"escapeHtml" : true,
+			"expectedColumnCount" : 0,
+			"expectedRowCount" : 0,
+			"footnotes" : [],
+			"messages" : [],
+			"name" : "stats",
+			"nestedOptionMustBe" : {},
+			"nestedOptionMustContain" : {},
+			"optionMustBe" : 
+			{
+				"ciBootstrapSamples" : 1000,
+				"coefficientOfVariation" : false,
+				"descriptivesTableTransposed" : false,
+				"iqr" : false,
+				"kurtosis" : false,
+				"mad" : false,
+				"madRobust" : false,
+				"maximum" : true,
+				"mean" : true,
+				"meanCi" : false,
+				"meanCiLevel" : 0.94999999999999996,
+				"meanCiMethod" : "oneSampleTTest",
+				"median" : false,
+				"minimum" : true,
+				"missing" : true,
+				"mode" : false,
+				"percentileValues" : [],
+				"percentiles" : false,
+				"quantilesForEqualGroups" : false,
+				"quantilesForEqualGroupsNumber" : 4,
+				"quartiles" : false,
+				"range" : false,
+				"sd" : true,
+				"sdCi" : false,
+				"sdCiLevel" : 0.94999999999999996,
+				"sdCiMethod" : "chiSquaredModel",
+				"seMean" : false,
+				"shapiroWilkTest" : false,
+				"skewness" : false,
+				"splitBy" : "",
+				"splitBy.types" : [],
+				"sum" : false,
+				"valid" : true,
+				"variables" : 
+				[
+					"JaspColumn_17_Encoded",
+					"JaspColumn_15_Encoded",
+					"JaspColumn_26_Encoded",
+					"JaspColumn_64_Encoded",
+					"JaspColumn_82_Encoded",
+					"JaspColumn_76_Encoded",
+					"JaspColumn_83_Encoded",
+					"JaspColumn_98_Encoded",
+					"JaspColumn_102_Encoded"
+				],
+				"variables.types" : 
+				[
+					"ordinal",
+					"ordinal",
+					"ordinal",
+					"ordinal",
+					"scale",
+					"scale",
+					"scale",
+					"scale",
+					"scale"
+				],
+				"variance" : false,
+				"varianceCi" : false,
+				"varianceCiLevel" : 0.94999999999999996,
+				"varianceCiMethod" : "chiSquaredModel"
+			},
+			"optionMustContain" : {},
+			"position" : 1,
+			"rowNames" : 
+			{
+				"citations" : [],
+				"error" : false,
+				"errorMessage" : "",
+				"escapeHtml" : true,
+				"fields" : {},
+				"listType" : "string",
+				"messages" : [],
+				"name" : "",
+				"nestedOptionMustBe" : {},
+				"nestedOptionMustContain" : {},
+				"optionMustBe" : {},
+				"optionMustContain" : {},
+				"position" : 9999,
+				"rows" : 
+				[
+					"JaspColumn_17_Encoded",
+					"JaspColumn_15_Encoded",
+					"JaspColumn_26_Encoded",
+					"JaspColumn_64_Encoded",
+					"JaspColumn_82_Encoded",
+					"JaspColumn_76_Encoded",
+					"JaspColumn_83_Encoded",
+					"JaspColumn_98_Encoded",
+					"JaspColumn_102_Encoded"
+				],
+				"title" : "rowNames",
+				"type" : "list"
+			},
+			"rowTitles" : 
+			{
+				"citations" : [],
+				"error" : false,
+				"errorMessage" : "",
+				"escapeHtml" : true,
+				"fields" : {},
+				"listType" : "string",
+				"messages" : [],
+				"name" : "",
+				"nestedOptionMustBe" : {},
+				"nestedOptionMustContain" : {},
+				"optionMustBe" : {},
+				"optionMustContain" : {},
+				"position" : 9999,
+				"rows" : [],
+				"title" : "rowTitles",
+				"type" : "list"
+			},
+			"showSpecifiedColumnsOnly" : false,
+			"specifiedColumns" : 
+			[
+				"Maximum",
+				"Mean",
+				"Minimum",
+				"Missing",
+				"Std. Deviation",
+				"Valid",
+				"Variable"
+			],
+			"status" : "complete",
+			"title" : "Descriptive Statistics",
+			"transposeTable" : true,
+			"transposeWithOvertitle" : false,
+			"type" : "table"
+		}
+	},
+	"data_order" : 
+	{
+		"pieCharts" : 1,
+		"stats" : 0
+	},
+	"error" : false,
+	"errorMessage" : "",
+	"escapeHtml" : true,
+	"initCollapsed" : false,
+	"messages" : [],
+	"name" : "",
+	"nestedOptionMustBe" : {},
+	"nestedOptionMustContain" : {},
+	"optionMustBe" : {},
+	"optionMustContain" : {},
+	"options" : 
+	{
+		".meta" : 
+		{
+			"densityPlotSeparate" : 
+			{
+				"shouldEncode" : true
+			},
+			"heatmapHorizontalAxis" : 
+			{
+				"shouldEncode" : true
+			},
+			"heatmapVerticalAxis" : 
+			{
+				"shouldEncode" : true
+			},
+			"splitBy" : 
+			{
+				"shouldEncode" : true
+			},
+			"variables" : 
+			{
+				"shouldEncode" : true
+			}
+		},
+		"associationMatrixUse" : "everything",
+		"boxPlot" : false,
+		"boxPlotBoxPlot" : true,
+		"boxPlotColourPalette" : false,
+		"boxPlotJitter" : false,
+		"boxPlotOutlierLabel" : false,
+		"boxPlotViolin" : false,
+		"ciBootstrapSamples" : 1000,
+		"coefficientOfVariation" : false,
+		"colorPalette" : "colorblind",
+		"correlation" : false,
+		"correlationPlots" : false,
+		"covariance" : false,
+		"customHistogramPosition" : "stack",
+		"densityPlot" : false,
+		"densityPlotCategoricalType" : "count",
+		"densityPlotSeparate" : "",
+		"densityPlotSeparate.types" : [],
+		"densityPlotTransparency" : 20.0,
+		"densityPlotType" : "density",
+		"descriptivesTableTransposed" : false,
+		"distributionAndCorrelationPlotDensity" : false,
+		"distributionAndCorrelationPlotHistogramBinWidthType" : "sturges",
+		"distributionAndCorrelationPlotHistogramManualNumberOfBins" : 30.0,
+		"distributionAndCorrelationPlotRugMarks" : false,
+		"distributionPlots" : false,
+		"dotPlot" : false,
+		"frequencyTables" : false,
+		"frequencyTablesMaximumDistinctValues" : 10,
+		"heatmapDisplayValue" : false,
+		"heatmapDisplayValueRelativeTextSize" : 1.0,
+		"heatmapHorizontalAxis" : "",
+		"heatmapHorizontalAxis.types" : [],
+		"heatmapLegend" : false,
+		"heatmapPlot" : false,
+		"heatmapStatisticContinuous" : "mean",
+		"heatmapStatisticDiscrete" : "mode",
+		"heatmapTileWidthHeightRatio" : 1.0,
+		"heatmapVerticalAxis" : "",
+		"heatmapVerticalAxis.types" : [],
+		"intervalPlot" : false,
+		"iqr" : false,
+		"kurtosis" : false,
+		"likertPlot" : false,
+		"likertPlotAdjustableFontSize" : "normal",
+		"likertPlotAssumeVariablesSameLevel" : false,
+		"mad" : false,
+		"madRobust" : false,
+		"maximum" : true,
+		"mean" : true,
+		"meanCi" : false,
+		"meanCiLevel" : 0.94999999999999996,
+		"meanCiMethod" : "oneSampleTTest",
+		"median" : false,
+		"minimum" : true,
+		"missing" : true,
+		"mode" : false,
+		"paretoPlot" : false,
+		"paretoPlotRule" : false,
+		"paretoPlotRuleCi" : 0.94999999999999996,
+		"percentileValues" : [],
+		"percentiles" : false,
+		"pieChart" : true,
+		"plotHeight" : 320,
+		"plotWidth" : 480,
+		"qqPlot" : false,
+		"quantilesForEqualGroups" : false,
+		"quantilesForEqualGroupsNumber" : 4,
+		"quartiles" : false,
+		"range" : false,
+		"scatterPlot" : false,
+		"scatterPlotGraphTypeAbove" : "density",
+		"scatterPlotGraphTypeRight" : "density",
+		"scatterPlotLegend" : true,
+		"scatterPlotRegressionLine" : true,
+		"scatterPlotRegressionLineCi" : true,
+		"scatterPlotRegressionLineCiLevel" : 0.94999999999999996,
+		"scatterPlotRegressionLineType" : "linear",
+		"sd" : true,
+		"sdCi" : false,
+		"sdCiLevel" : 0.94999999999999996,
+		"sdCiMethod" : "chiSquaredModel",
+		"seMean" : false,
+		"shapiroWilkTest" : false,
+		"skewness" : false,
+		"splitBy" : "",
+		"splitBy.types" : [],
+		"statisticsValuesAreGroupMidpoints" : false,
+		"stemAndLeaf" : false,
+		"stemAndLeafScale" : 1.0,
+		"sum" : false,
+		"valid" : true,
+		"variables" : 
+		[
+			"JaspColumn_17_Encoded",
+			"JaspColumn_15_Encoded",
+			"JaspColumn_26_Encoded",
+			"JaspColumn_64_Encoded",
+			"JaspColumn_82_Encoded",
+			"JaspColumn_76_Encoded",
+			"JaspColumn_83_Encoded",
+			"JaspColumn_98_Encoded",
+			"JaspColumn_102_Encoded"
+		],
+		"variables.types" : 
+		[
+			"ordinal",
+			"ordinal",
+			"ordinal",
+			"ordinal",
+			"scale",
+			"scale",
+			"scale",
+			"scale",
+			"scale"
+		],
+		"variance" : false,
+		"varianceCi" : false,
+		"varianceCiLevel" : 0.94999999999999996,
+		"varianceCiMethod" : "chiSquaredModel"
+	},
+	"order_increment" : 2,
+	"position" : 9999,
+	"relativePathKeep" : "resources/0/state",
+	"title" : "Descriptive Statistics",
+	"type" : "results"
+}
